@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/ewf83/OneDrive/Desktop/**)",
+      "Bash(mkdir -p /tmp/axiom_v2b_extract)",
+      "Bash(unzip -o \"Axiom_Signal_Phase_V2B_FULL.zip\" -d /tmp/axiom_v2b_extract)",
+      "Bash(unzip -p \"c:/Users/ewf83/OneDrive/Desktop/Axiom_Signal_Phase_V2B_FULL.zip\" lib/flows/salesEngine.ts)",
+      "Read(//c/Users/ewf83/axiom-field-app/**)",
+      "Bash(npx tsc:*)"
+    ]
+  }
+}

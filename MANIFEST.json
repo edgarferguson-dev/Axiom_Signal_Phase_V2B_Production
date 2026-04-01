@@ -1,0 +1,28 @@
+{
+  "package_name": "Axiom Signal Phase V2B Production",
+  "phase": "3C",
+  "purpose": "drop-in refined foundation bundle for VS Code or Claude Code",
+  "replace_files": [
+    "types/session.ts",
+    "store/sessionStore.ts",
+    "lib/flows/salesEngine.ts",
+    "components/demo/DemoEngine.tsx",
+    "components/layout/topbar.tsx",
+    "components/coaching/LiveCoachingOverlay.tsx"
+  ],
+  "new_files": [
+    "types/disposition.ts",
+    "lib/flows/dispositionEngine.ts",
+    "lib/flows/scoringEngine.ts",
+    "lib/flows/intelEngine.ts",
+    "components/brand/Logo.tsx",
+    "components/layout/PublicPrivateSplit.tsx",
+    "app/app-layout.tsx",
+    "app/page.tsx",
+    "app/session/[sessionId]/intake/page.tsx",
+    "app/session/[sessionId]/field-read/page.tsx",
+    "app/session/[sessionId]/live-demo/page.tsx",
+    "app/session/[sessionId]/disposition/page.tsx",
+    "app/session/[sessionId]/recap/page.tsx"
+  ]
+}
